@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamingPC</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="video-background-wrapper">
+        <video playsinline autoplay muted loop poster="poster.jpg" id="bg-video">
+            <source src="bg-video-index.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="video-overlay"></div>
+    
+    <header class="site-header">
+        <div class="logo-container">
+            <a href="index.html" class="logo-link">
+                <h1>gamingPC</h1>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="cart.html" class="cart-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                        </svg>
+                        Корзина
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <section class="shop">
+                <h2>Выбери, что по душе</h2>
+                
+                <div class="product-grid">
+
+                    <div class="product-card">
+                        <a href="white-build.html" class="product-image-link">
+                            <img src="case-white.png" alt="Белая Сборка" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <a href="white-build.html" class="product-title-link">
+                                <h3>Белая Сборка</h3>
+                            </a>
+                            <p>Светлая, чистая сборка с упором на RGB-подсветку и максимальную эстетику.</p>
+                            
+                            <button class="product-button" onclick="addToCart('white-build', 'Белая Сборка', 315000, 'case-white.png')">
+                                Купить (315,000 руб.)
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <a href="black-build.html" class="product-image-link">
+                            <img src="case-black.png" alt="Черная Сборка" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <a href="black-build.html" class="product-title-link">
+                                <h3>Черная Сборка</h3>
+                            </a>
+                            <p>Строгая, мощная сборка. Максимум производительности.</p>
+                            
+                            <button class="product-button" onclick="addToCart('black-build', 'Черная Сборка', 400000, 'case-black.png')">
+                                Купить (400,000 руб.)
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 (Деркач Владислав). Магазин gamingPC.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>
